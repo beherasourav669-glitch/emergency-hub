@@ -1,0 +1,16 @@
+{
+  "name": "Emergency Hub",
+  "short_name": "SOS Hub",
+  "description": "Fast access to emergency services and first-aid guidance.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#da3633",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/9312/9312389.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
